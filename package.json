@@ -1,0 +1,28 @@
+{
+  "name": "capital-one-qbo-audit",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-dependency Node.js CLI to validate Capital One QuickBooks .qbo Web Connect files for INTU.BID 1009, OL-222 compliance, duplicate FITIDs, unescaped XML entities, and exact BigInt cent totals.",
+  "bin": {
+    "capital-one-qbo-audit": "./cli.mjs"
+  },
+  "scripts": {
+    "test": "node test.mjs"
+  },
+  "keywords": [
+    "capital-one",
+    "quickbooks",
+    "qbo",
+    "credit-card",
+    "accounting",
+    "audit",
+    "cli"
+  ],
+  "author": "PDFFields <ezra@pdffields.com>",
+  "license": "MIT",
+  "homepage": "https://www.pdffields.com/capital-one-statement-to-qbo",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pdffields/capital-one-qbo-audit.git"
+  }
+}
